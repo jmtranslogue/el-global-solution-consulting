@@ -1,0 +1,68 @@
+HTTrack3.49-2+htsswf+htsjava launched on Sat, 23 May 2026 15:09:53 at http://el-by-demora.local/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" http://el-by-demora.local/ -O1 "C:\Mes Sites Web\site el global solution consulting" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+15:10:46	Warning: 	Retry after error -4 (No data (connection closed)) at link el-by-demora.local/feed/ (from el-by-demora.local/)
+15:10:47	Warning: 	File not parsed, looks like binary: el-by-demora.local/wp-content/uploads/2026/05/HERO-3.webp
+15:10:47	Warning: 	File not parsed, looks like binary: el-by-demora.local/wp-content/uploads/2026/04/IMAGE-AP-HERO-2.webp
+15:10:47	Warning: 	Retry after error -4 (No data (connection closed)) at link el-by-demora.local/wp-content/plugins/elementor/assets/css/widget-image-box.min.css?ver=4.0.9 (from el-by-demora.local/)
+15:10:48	Warning: 	Retry after error -4 (No data (connection closed)) at link el-by-demora.local/wp-includes/js/jquery/jquery.min.js?ver=3.7.1 (from el-by-demora.local/)
+15:10:49	Warning: 	File not parsed, looks like binary: el-by-demora.local/wp-content/uploads/2026/05/LOGO-EL-SIGLE-150x150.webp
+15:10:49	Warning: 	File not parsed, looks like binary: el-by-demora.local/wp-content/uploads/2026/05/LOGO-EL-SIGLE.webp
+15:10:49	Warning: 	File not parsed, looks like binary: el-by-demora.local/wp-content/uploads/2026/04/cropped-LOGO-EL-GLOBAL-SOLUTION-CONSULTING-90x66.webp
+15:11:40	Warning: 	Retry after error -4 (No data (connection closed)) at link el-by-demora.local/Services/ (from el-by-demora.local/)
+15:11:40	Warning: 	Retry after error -4 (No data (connection closed)) at link el-by-demora.local/Service/ (from el-by-demora.local/)
+15:11:40	Warning: 	File not parsed, looks like binary: el-by-demora.local/wp-content/uploads/2026/05/Capture-360.webp
+15:11:40	Warning: 	File not parsed, looks like binary: el-by-demora.local/wp-content/uploads/2026/05/Capture-solution-sur-mesure.webp
+15:11:40	Warning: 	File not parsed, looks like binary: el-by-demora.local/wp-content/uploads/2026/05/Capture-consultant-experimente.webp
+15:11:40	Warning: 	File not parsed, looks like binary: el-by-demora.local/wp-content/uploads/2026/05/Capture-culture-du-resultat.webp
+15:11:40	Warning: 	File not parsed, looks like binary: el-by-demora.local/wp-content/uploads/2026/05/Capture-accompagnement-durable.webp
+15:11:40	Warning: 	Retry after error -4 (No data (connection closed)) at link el-by-demora.local/wp-content/uploads/2026/05/Capture-enjeux-en-opportunite.webp (from el-by-demora.local/)
+15:11:40	Warning: 	Retry after error -4 (No data (connection closed)) at link el-by-demora.local/wp-content/uploads/2026/05/Capture-approche-coherente.webp (from el-by-demora.local/)
+15:11:41	Warning: 	File not parsed, looks like binary: el-by-demora.local/wp-content/uploads/2026/05/Capture-engagement-et-proximite.webp
+15:11:41	Warning: 	Retry after error -4 (No data (connection closed)) at link el-by-demora.local/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.0.9 (from el-by-demora.local/)
+15:11:41	Warning: 	Retry after error -4 (No data (connection closed)) at link el-by-demora.local/wp-content/plugins/elementor/assets/css/widget-image-box.min.css?ver=4.0.9 (from el-by-demora.local/)
+15:11:42	Warning: 	Retry after error -4 (No data (connection closed)) at link el-by-demora.local/wp-json/oembed/1.0/embed?url=http%3A%2F%2Fel-by-demora.local%2Fa-propos%2F (from el-by-demora.local/a-propos/)
+15:11:42	Warning: 	Retry after error -4 (No data (connection closed)) at link el-by-demora.local/wp-json/oembed/1.0/embed?url=http%3A%2F%2Fel-by-demora.local%2Fa-propos%2F&format=xml (from el-by-demora.local/a-propos/)
+15:11:44	Warning: 	File not parsed, looks like binary: el-by-demora.local/wp-content/uploads/2026/04/MISSION-3.webp
+15:11:44	Error: 	"Not Found" (404) at link el-by-demora.local/wp-content/uploads/elementor/css/local-12-frontend-desktop.css?ver=6a10711dbb388 (from el-by-demora.local/a-propos/)
+15:11:44	Warning: 	Retry after error -4 (No data (connection closed)) at link el-by-demora.local/wp-content/uploads/elementor/css/local-12-frontend-tablet.css?ver=6a10711dbb388 (from el-by-demora.local/a-propos/)
+15:11:44	Error: 	"Not Found" (404) at link el-by-demora.local/wp-content/uploads/elementor/css/local-12-frontend-mobile.css?ver=6a10711dbb388 (from el-by-demora.local/a-propos/)
+15:11:44	Warning: 	Moved Permanently for el-by-demora.local/?p=12
+15:11:44	Warning: 	File has moved from el-by-demora.local/?p=12 to http://el-by-demora.local/a-propos/
+15:11:44	Warning: 	File not parsed, looks like binary: el-by-demora.local/wp-content/uploads/2026/04/LOGO-EL-GLOBAL-SOLUTION-CONSULTING.webp
+15:11:44	Warning: 	File not parsed, looks like binary: el-by-demora.local/wp-content/uploads/2026/05/LOGO-EL-BY-DEMORA.webp
+15:11:44	Warning: 	File not parsed, looks like binary: el-by-demora.local/wp-content/uploads/2026/05/LOGO-DMG.webp
+15:11:44	Warning: 	File not parsed, looks like binary: el-by-demora.local/wp-content/uploads/2026/04/MISSION-1.webp
+15:11:44	Warning: 	File not parsed, looks like binary: el-by-demora.local/wp-content/uploads/2026/05/vision.webp
+15:11:44	Warning: 	File not parsed, looks like binary: el-by-demora.local/wp-content/uploads/2026/04/NOS-VALEURS-2.webp
+15:11:44	Warning: 	File not parsed, looks like binary: el-by-demora.local/wp-content/uploads/2026/04/NOS-VALEURS-1.webp
+15:11:44	Warning: 	File not parsed, looks like binary: el-by-demora.local/wp-content/uploads/2026/04/MISSION-4.webp
+15:11:44	Warning: 	Retry after error -4 (No data (connection closed)) at link el-by-demora.local/wp-json/oembed/1.0/embed?url=http%3A%2F%2Fel-by-demora.local%2Fservice%2F&format=xml (from el-by-demora.local/service/)
+15:11:45	Warning: 	File not parsed, looks like binary: el-by-demora.local/wp-content/uploads/2026/04/MISSION-2.webp
+15:11:45	Error: 	"Not Found" (404) at link el-by-demora.local/wp-content/uploads/elementor/css/local-14-frontend-desktop.css?ver=6a10711953ad7 (from el-by-demora.local/service/)
+15:11:45	Warning: 	Moved Permanently for el-by-demora.local/?p=14
+15:11:45	Warning: 	File has moved from el-by-demora.local/?p=14 to http://el-by-demora.local/service/
+15:11:45	Warning: 	Retry after error -4 (No data (connection closed)) at link el-by-demora.local/wp-content/uploads/2026/04/SERVICE-DIGITAL.webp (from el-by-demora.local/service/)
+15:11:45	Warning: 	File not parsed, looks like binary: el-by-demora.local/wp-content/uploads/2026/04/SERVICE-GESTION.webp
+15:11:45	Warning: 	File not parsed, looks like binary: el-by-demora.local/wp-content/uploads/2026/04/SERVICE-STRATEGIE.webp
+15:11:45	Warning: 	File not parsed, looks like binary: el-by-demora.local/wp-content/uploads/2026/04/SERVICE-FORMATION.webp
+15:11:45	Warning: 	Retry after error -4 (No data (connection closed)) at link el-by-demora.local/wp-json/oembed/1.0/embed?url=http%3A%2F%2Fel-by-demora.local%2Fcontact%2F&format=xml (from el-by-demora.local/contact/)
+15:11:45	Warning: 	File not parsed, looks like binary: el-by-demora.local/wp-content/uploads/2026/05/HERO-2.webp
+15:11:45	Error: 	"Not Found" (404) at link el-by-demora.local/wp-content/uploads/elementor/css/local-18-frontend-desktop.css?ver=6a1070ab4fb7f (from el-by-demora.local/contact/)
+15:11:45	Warning: 	Retry after error -4 (No data (connection closed)) at link el-by-demora.local/?p=18 (from el-by-demora.local/contact/)
+15:11:46	Error: 	"Not Found" (404) at link el-by-demora.local/Services/ (from el-by-demora.local/)
+15:11:47	Warning: 	File not parsed, looks like binary: el-by-demora.local/wp-content/uploads/2026/05/Capture-enjeux-en-opportunite.webp
+15:11:47	Warning: 	File not parsed, looks like binary: el-by-demora.local/wp-content/uploads/2026/05/Capture-approche-coherente.webp
+15:11:47	Error: 	"Not Found" (404) at link el-by-demora.local/wp-content/uploads/elementor/css/local-12-frontend-tablet.css?ver=6a10711dbb388 (from el-by-demora.local/a-propos/)
+15:11:47	Warning: 	Retry after error -4 (No data (connection closed)) at link el-by-demora.local/wp-json/oembed/1.0/embed?url=http%3A%2F%2Fel-by-demora.local%2Fservice%2F&format=xml (from el-by-demora.local/service/)
+15:11:47	Warning: 	File not parsed, looks like binary: el-by-demora.local/wp-content/uploads/2026/04/SERVICE-DIGITAL.webp
+15:11:48	Warning: 	Moved Permanently for el-by-demora.local/?p=18
+15:11:48	Warning: 	File has moved from el-by-demora.local/?p=18 to http://el-by-demora.local/contact/
+
+HTTrack Website Copier/3.49-2 mirror complete in 1 minutes 56 seconds : 98 links scanned, 71 files written (3539547 bytes overall) [2207679 bytes received at 19031 bytes/sec], 2412611 bytes transferred using HTTP compression in 37 files, ratio 15%, 4.2 requests per connection
+(6 errors, 51 warnings, 0 messages)
